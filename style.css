@@ -1,0 +1,118 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:
+    linear-gradient(rgba(0,0,0,0.55),
+    rgba(0,0,0,0.55)),
+    url("https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg");
+    
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.container{
+    width:450px;
+    padding:30px;
+    text-align:center;
+    border-radius:20px;
+
+    background:rgba(0,0,0,0.65);
+    backdrop-filter:blur(15px);
+
+    box-shadow:0 10px 40px rgba(0,0,0,0.6);
+}
+
+h1{
+    color:white;
+    margin-bottom:25px;
+}
+
+.stopwatch{
+    font-size:55px;
+    font-weight:bold;
+    color:white;
+    margin:25px 0;
+}
+
+.buttons{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+}
+
+button{
+    padding:12px 20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+}
+
+#start{
+    background:#22c55e;
+    color:white;
+}
+
+#pause{
+    background:#f59e0b;
+    color:white;
+}
+
+#reset{
+    background:#ef4444;
+    color:white;
+}
+
+#lap{
+    background:#3b82f6;
+    color:white;
+}
+
+.laps-container{
+    margin-top:25px;
+    max-height:220px;
+    overflow-y:auto;
+}
+
+.laps-container h2{
+    color:white;
+    margin-bottom:10px;
+}
+
+#laps{
+    list-style:none;
+}
+
+#laps li{
+    background:#111827;
+    color:#f8fafc;
+    padding:12px;
+    margin-bottom:10px;
+    border-radius:10px;
+    border-left:4px solid #3b82f6;
+    box-shadow:0 4px 10px rgba(0,0,0,0.4);
+}
+.laps-container::-webkit-scrollbar{
+    width:8px;
+}
+
+.laps-container::-webkit-scrollbar-thumb{
+    background:#3b82f6;
+    border-radius:10px;
+}
