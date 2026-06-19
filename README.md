@@ -1,7 +1,5 @@
 Stopwatch Web Application
 
-This project is created as part of Prodigy InfoTech Web Development Internship - Task 02.
-
 A modern and responsive Stopwatch Web Application built using HTML, CSS, and JavaScript. 
 The application enables accurate time tracking with Start, Pause, Reset, and Lap functionalities. 
 It features a clean user interface, real-time lap recording, smooth interactions, and a visually appealing design for an enhanced user experience.
